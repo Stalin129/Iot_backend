@@ -22,7 +22,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/auth")
 
-@CrossOrigin(origins = "http://localhost:5173")
+
 public class DeviceController {
     private final DeviceRepository deviceRepository;
     private final CommandRepository commandRepository;
